@@ -1,4 +1,4 @@
-\# 🍕 La Casa Restaurant
+\# La Casa Restaurant
 
 
 
@@ -6,21 +6,21 @@ Website de restaurant avec systeme de commande en ligne et dashboard admin.
 
 
 
-\## 🚀 Technologies
+\## Technologies
 
 
 
-\- \*\*Frontend:\*\* React + Vite + SASS
+\- Frontend: React + Vite + SASS
 
-\- \*\*Backend:\*\* Node.js + Express + Prisma
+\- Backend: Node.js + Express + Prisma
 
-\- \*\*Database:\*\* PostgreSQL
+\- Database: PostgreSQL
 
-\- \*\*Auth:\*\* JWT (JSON Web Tokens)
+\- Auth: JWT
 
 
 
-\## 📋 Features
+\## Features
 
 
 
@@ -30,13 +30,13 @@ Website de restaurant avec systeme de commande en ligne et dashboard admin.
 
 \- Panier d'achat
 
-\- Dashboard Admin (Gerer menu, commandes, statuts)
+\- Dashboard Admin
 
-\- Upload d'images pour les plats
+\- Upload d'images
 
 
 
-\## 🔧 Installation
+\## Installation
 
 
 
@@ -66,7 +66,7 @@ npm run dev
 
 \### Admin Login
 
-\- Email: admin@lacasa.fr
+Email: admin@lacasa.fr
 
-\- Password: admin123
+Password: admin123
 
